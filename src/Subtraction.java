@@ -1,8 +1,8 @@
 /**
  * Performs subtraction of two numbers. This class implements the BinaryOperation interface.
  * 
- * @author Kyle Robert Harrison
- * @version 1.0, 6 Mar 2025
+ * @author Neo Chen Yue
+ * @version 1.1 17 Sep 2025
  */
 public class Subtraction implements BinaryOperation {
 
